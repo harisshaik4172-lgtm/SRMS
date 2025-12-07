@@ -1,0 +1,9 @@
+----- Added Student -----
+Date: 2025-12-07 17:56
+ID: 11285
+Name: haris
+Year: 2
+Section: ad
+CGPA: 7.00
+-------------------------
+
